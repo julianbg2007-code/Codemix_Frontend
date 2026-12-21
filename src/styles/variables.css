@@ -1,0 +1,41 @@
+:root {
+  /* Colores principales */
+  --color-primary: #3867e8;
+  --color-primary-dark: #2e57cb;
+  --color-primary-light: #eaf0ff;
+
+  /* Menú lateral */
+  --color-sidebar: #172338;
+  --color-sidebar-secondary: #22334e;
+
+  /* Colores de texto */
+  --color-text: #202b3c;
+  --color-text-secondary: #7c8798;
+
+  /* Fondos */
+  --color-background: #f4f6fa;
+  --color-white: #ffffff;
+
+  /* Estados */
+  --color-success: #15966b;
+  --color-success-bg: #e6f6ef;
+
+  --color-warning: #d98b25;
+  --color-warning-bg: #fff4df;
+
+  --color-danger: #d94b55;
+  --color-danger-bg: #fff0f0;
+
+  /* Bordes y sombras */
+  --color-border: #e8edf3;
+  --shadow-card: 0 3px 12px rgba(23, 35, 56, 0.04);
+
+  /* Medidas */
+  --sidebar-width: 248px;
+  --header-height: 76px;
+
+  /* Bordes redondeados */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
